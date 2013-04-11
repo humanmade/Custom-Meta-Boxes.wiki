@@ -2,14 +2,15 @@ A simple text input field
 
 ## Args
 
-* **type** input (required)
-* **readonly** true|false
+* **id** string (required)
+* **type** 'input' (required)
+* **readonly** true | false
 * **cols** int [1-12]
 
 Example Usage
 
 	array( 
-		'id' => 'input', 
-		'name' => 'A Simple Text Input', 
+		'id' => 'example-field-text', 
+		'name' => 'A simple text input', 
 		'type' => 'text', 
 	),
