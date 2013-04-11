@@ -9,7 +9,7 @@ A simple text input field
 * **readonly** true | false
 * **cols** int [1-12]
 
-Example Usage
+## Example  Usage
 
 	array( 
 		'id'   => 'example-field-text', 
