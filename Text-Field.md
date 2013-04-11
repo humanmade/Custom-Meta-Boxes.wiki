@@ -10,7 +10,7 @@ A simple text input field
 Example Usage
 
 	array( 
-		'id' => 'example-field-text', 
+		'id'   => 'example-field-text', 
 		'name' => 'A simple text input', 
 		'type' => 'text', 
 	),
