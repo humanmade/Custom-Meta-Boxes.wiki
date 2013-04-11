@@ -13,7 +13,12 @@ A select field. Options can be set manually by passing an array of option value 
 ## Example Usage
 
 	array( 
-		'id'   => 'example-field-text', 
-		'name' => 'A simple text input', 
-		'type' => 'select', 
+		'id'      => 'example-field-text', 
+		'name'    => 'A simple text input', 
+		'type'    => 'select', 
+		'options' => array(
+			'option-1' => 'Option 1',
+			'option-2' => 'Option 2',
+			'option-3' => 'Option 3',
+		)
 	),
