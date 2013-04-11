@@ -6,8 +6,8 @@ A simple text input field
 
 * **id** string (required)
 * **type** 'text' (required)
-* **repeatable** true | false
-* **readonly** true | false
+* **repeatable** bool
+* **readonly** bool
 * **cols** int [1-12]
 
 ## Example Usage
