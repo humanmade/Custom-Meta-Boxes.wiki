@@ -1,5 +1,7 @@
 A simple text input field
 
+![Text Field](https://f.cloud.github.com/assets/494927/368477/3bc9b674-a2c1-11e2-89b3-022be09dd922.png)
+
 ## Args
 
 * **id** string (required)
