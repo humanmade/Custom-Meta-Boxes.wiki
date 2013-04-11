@@ -2,7 +2,7 @@ Post select field. Displays a select input allowing the user to select a post.
 
 By default, the last 5 posts are available. It is reccommended to use the 'use_ajax' argument, to populate the field options.
 
-![Taxonomy Select Field](https://f.cloud.github.com/assets/494927/369480/5e26cb28-a2d8-11e2-8065-5e0bfb8b7d72.png)
+![Post Select Field](https://f.cloud.github.com/assets/494927/369481/5e254a28-a2d8-11e2-9654-ae759900f6d0.png)
 
 Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement for select boxes.
 
