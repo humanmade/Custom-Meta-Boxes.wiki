@@ -15,8 +15,8 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 ## Example Usage
 
 	array( 
-		'id'      => 'example-field-taxonomy-select', 
-		'name'    => 'Taxonomy Select Field', 
-		'type' => 'taxonomy_select', 
+		'id'       => 'example-field-taxonomy-select', 
+		'name'     => 'Taxonomy Select Field', 
+		'type'     => 'taxonomy_select', 
 		'taxonomy' => 'category' 
 	);
