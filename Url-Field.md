@@ -1,3 +1,7 @@
+A URL Field.
+
+https://f.cloud.github.com/assets/494927/368632/b43b92be-a2c4-11e2-9f59-582736910ef7.png
+
 ## Args
 
 * **id** string (required)
