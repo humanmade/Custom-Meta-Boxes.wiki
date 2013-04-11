@@ -7,15 +7,14 @@ The value saved is the attachment id.
 ## Args
 
 * **id** string (required)
-* **type** 'text' (required)
+* **type** 'file' (required)
 * **repeatable** bool
-* **readonly** bool
 * **cols** int [1-12]
 
 ## Example Usage
 
 	array( 
-		'id'   => 'example-field-text', 
-		'name' => 'A simple text input', 
-		'type' => 'text', 
+		'id'   => 'example-field-file', 
+		'name' => 'A file input', 
+		'type' => 'file', 
 	),
