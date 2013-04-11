@@ -5,11 +5,11 @@ A simple text input field
 ## Args
 
 * **id** string (required)
-* **type** 'input' (required)
+* **type** 'text' (required)
 * **readonly** true | false
 * **cols** int [1-12]
 
-## Example  Usage
+## Example Usage
 
 	array( 
 		'id'   => 'example-field-text', 
