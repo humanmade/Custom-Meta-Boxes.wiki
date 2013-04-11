@@ -4,6 +4,8 @@ A URL Field.
 
 ## Args
 
+Some arguments are required, some are optional
+
 * **id** string (required)
 * **type** 'text_url' (required)
 * **repeatable** bool
