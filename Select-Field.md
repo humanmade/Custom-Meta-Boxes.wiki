@@ -6,7 +6,7 @@ A select field. Options can be set manually by passing an array of option value 
 
 * **id** string (required)
 * **type** 'text' (required)
-* **options** array (required) - Array value is displayed and Array key is used as value.
+* **options** array (required) - option_value => Option Name
 * **repeatable** bool
 * **cols** int [1-12]
 
