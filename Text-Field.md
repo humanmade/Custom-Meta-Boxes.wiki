@@ -4,11 +4,11 @@ A simple text input field
 
 ## Args
 
-* **id** string (required)
-* **type** 'text' (required)
-* **repeatable** bool
-* **readonly** bool
-* **cols** int [1-12]
+* **id** (string) (required)
+* **type** 'text' (string) (required)
+* **repeatable** (bool)
+* **readonly** (bool)
+* **cols** (int) [1-12]
 
 ## Example Usage
 
