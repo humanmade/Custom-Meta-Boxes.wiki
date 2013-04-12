@@ -17,12 +17,14 @@ Each meta box can be created using the arguments listed below.
 
 	function cmb_sample_metaboxes( array $meta_boxes ) {
 		
-		array(
+		$meta_boxes[] = array(
 			'title' => 'CMB Test - all fields',
 			'pages' => 'post',
 			'context'    => 'normal',
 			'priority'   => 'high',
 			'fields' => $fields
 		);
+
+		return $meta_boxes; 
 	
 	}
