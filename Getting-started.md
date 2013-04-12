@@ -14,6 +14,7 @@ Each meta box can be created using the arguments listed below.
 ## Example Code
 
 	add_filter( 'cmb_meta_boxes', 'cmb_sample_metaboxes' );
+
 	function cmb_sample_metaboxes( array $meta_boxes ) {
 		
 		array(
