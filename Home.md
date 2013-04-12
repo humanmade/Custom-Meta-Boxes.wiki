@@ -2,11 +2,11 @@ Available Field Types
 
 * [Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Text-Field)
 * [Small Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Small-Text-Field)
-* [File Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/File-Field)
 * [URL Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/URL-Field)
 * [Select Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Select-Field)
 * [Taxonomy Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Taxonomy-Select-Field)
 * [Post Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Post-Select-Field)
+* [File Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/File-Field)
 * [Image Upload Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Image-Upload-Field)
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 
