@@ -2,7 +2,7 @@ Post select field. Displays a select input allowing the user to select a post.
 
 Use the 'query' argument to modify the posts that will be available as options. See the documentation on [WP Query](https://codex.wordpress.org/Class_Reference/WP_Query) for more information.
 
-If the 'use_ajax' argument is set to true, the options are populated using an AJAX request.
+If the 'use_ajax' argument is set to true, the options are populated by an AJAX request when the select field is first clicked.
 
 ![Post Select Field](https://f.cloud.github.com/assets/494927/369481/5e254a28-a2d8-11e2-9654-ae759900f6d0.png)
 
