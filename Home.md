@@ -1,8 +1,8 @@
-Getting started
+### Getting started
 
 [See this guide for examples of setting up your custom meta boxes.](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Getting-started)
 
-Available Field Types
+### Available Field Types
 
 * [Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Text-Field)
 * [Small Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Small-Text-Field)
