@@ -1,4 +1,4 @@
-Creating a meta box.
+To create a meta box.
 
 ## Available Args
 
