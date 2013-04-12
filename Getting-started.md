@@ -18,7 +18,3 @@ Creating a meta box.
 			'priority'   => 'high',
 			'fields' => $fields
 		);
-
-		return $meta_boxes;
-
-	}
