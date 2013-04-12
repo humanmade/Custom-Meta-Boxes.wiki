@@ -7,7 +7,7 @@ Available Field Types
 * [Select Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Select-Field)
 * [Taxonomy Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Taxonomy-Select-Field)
 * [Post Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Post-Select-Field)
-* [Image Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Image-Field)
+* [Image Upload Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Image-Upload-Field)
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 
 Advanced tutorials:
