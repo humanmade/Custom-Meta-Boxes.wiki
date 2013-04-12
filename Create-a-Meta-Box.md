@@ -1,6 +1,8 @@
-The current method for adding your own meta boxes is to use the 'cmb_meta_boxes' filter to add your own meta boxe args to the array of meta boxes.
+The current method for adding your own meta boxes is to use the 'cmb_meta_boxes' filter to add your own meta box to the array of meta boxes.
 
-Each meta box can be created using the arguments listed below.
+Note that A change is planned that will make this process simpler, although backwards compatability will be maintained.
+
+Each meta box can be created by using the arguments listed below.
 
 ## Available Args
 
