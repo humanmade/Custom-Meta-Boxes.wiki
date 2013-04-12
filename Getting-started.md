@@ -22,7 +22,7 @@ Each meta box can be created using the arguments listed below.
 			'pages' => 'post',
 			'context'    => 'normal',
 			'priority'   => 'high',
-			'fields' => $fields
+			'fields' => $fields // an array of fields - see individual field documentation.
 		);
 
 		return $meta_boxes; 
