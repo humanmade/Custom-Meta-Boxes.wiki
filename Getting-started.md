@@ -1,4 +1,5 @@
-Getting Started
+## Example Code
+
 
 	add_filter( 'cmb_meta_boxes', 'cmb_sample_metaboxes' );
 
