@@ -1,6 +1,6 @@
 ### Getting started
 
-[Creating a custom meta box.](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Create-a-Meta-Box)
+* [Creating a custom meta box.](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Create-a-Meta-Box)
 
 ### Available Field Types
 
@@ -26,4 +26,4 @@
 
 ### Advanced tutorials:
 
-1. [Adding your own field types](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Adding-your-own-field-types)
+* [Adding your own field types](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Adding-your-own-field-types)
