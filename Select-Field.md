@@ -6,11 +6,12 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ## Args
 
-* **id** string (required)
+* **id** (string) (required)
 * **type** 'text' (required)
-* **options** array (required) - option_value => Option Name
-* **repeatable** bool
-* **cols** int [1-12]
+* **options** (array) (required) - option_value => Option Name
+* **allow_none** (bool) Enable option for 'none'.
+* **repeatable** (bool)
+* **cols** (int) [1-12]
 
 ## Example Usage
 
