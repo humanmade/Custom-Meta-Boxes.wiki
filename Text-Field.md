@@ -7,7 +7,8 @@ A simple text input field
 * **id** (string) (required)
 * **type** 'text' (string) (required)
 * **repeatable** (bool)
-* **readonly** (bool)
+* **Default** (string) Set a default value 
+* **readonly** (bool) Values submitted by readonly fields are not saved.
 * **cols** (int) [1-12]
 
 ## Example Usage
