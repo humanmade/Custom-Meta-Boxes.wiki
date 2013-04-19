@@ -2,12 +2,13 @@ A WYSIWYG editor field.
 
 ![WYSIWYG Field](https://f.cloud.github.com/assets/494927/369487/5e4192f0-a2d8-11e2-8c87-2599f912f67a.png)
 
+*Note* WYSIWYG fields are not currently compatable with repeatable fields and repeatable groups.
+
 ## Args
 
 * **id** (string) (required)
 * **type** 'wysiwyg' (string) (required)
 * **args** (array) wp_editor args.
-* **repeatable** (bool)
 * **cols** (int) [1-12]
 
 ## Example Usage
