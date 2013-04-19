@@ -5,7 +5,7 @@ Include the custom-meta-boxes.php framework file.
 * Include the `custom-meta-boxes.php` file. See example usage below.
 
         // Add to functions.php.
-       require_once( 'Custom-Meta-Boxes/custom-meta-boxes.php' );
+        require_once( 'Custom-Meta-Boxes/custom-meta-boxes.php' );
 
 ### Add as an MU Plugin
   * [For more information on MU plugins, refer to the WordPress Codex](http://codex.wordpress.org/Must_Use_Plugins)
