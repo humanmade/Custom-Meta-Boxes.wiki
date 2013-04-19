@@ -4,8 +4,8 @@ Include the custom-meta-boxes.php framework file.
 * Add the CMB directory to your theme directory.
 * Include the `custom-meta-boxes.php` file. See example usage below.
 
-	// Add to functions.php.
-	add require_once( 'Custom-Meta-Boxes/custom-meta-boxes.php' );
+        // Add to functions.php.
+        add require_once( 'Custom-Meta-Boxes/custom-meta-boxes.php' );
 
 ### Add as an MU Plugin
   * [For more information on MU plugins, refer to the WordPress Codex](http://codex.wordpress.org/Must_Use_Plugins)
