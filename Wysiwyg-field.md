@@ -8,7 +8,7 @@ A WYSIWYG editor field.
 
 * **id** (string) (required)
 * **type** 'wysiwyg' (string) (required)
-* **args** (array) wp_editor args.
+* **options** (array) wp_editor settings. [See WordPress codex](http://codex.wordpress.org/Function_Reference/wp_editor).
 * **cols** (int) [1-12]
 
 ## Example Usage
