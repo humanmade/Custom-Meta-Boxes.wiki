@@ -6,12 +6,12 @@ The value saved is the attachment id.
 
 ## Args
 
-* **id** string (required)
-* **desc** (string) Field description. Displayed below label.
+* **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field label.
 * **type** 'file' (required)
 * **desc** (string) Field description. Displayed below label.
-* **repeatable** bool
-* **cols** int [1-12]
+* **repeatable** (bool)
+* **cols** (int) [1-12]
 
 ## Example Usage
 
