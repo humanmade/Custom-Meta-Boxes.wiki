@@ -6,6 +6,8 @@ A textarea field
 
 * **id** (string) (required)
 * **type** 'textarea' (string) (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **cols** (int) [1-12]
 
