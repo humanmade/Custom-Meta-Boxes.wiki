@@ -8,6 +8,8 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 * **id** (string) (required)
 * **type** 'text' (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **options** (array) (required) - option_value => Option Name
 * **allow_none** (bool) Enable option for 'none'.
 * **repeatable** (bool)
