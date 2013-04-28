@@ -6,6 +6,8 @@ A WYSIWYG editor field.
 
 * **id** (string) (required)
 * **type** 'wysiwyg' (string) (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **options** (array) wp_editor settings. [See WordPress codex](http://codex.wordpress.org/Function_Reference/wp_editor).
 * **repeatable** (bool)
 * **cols** (int) [1-12]
@@ -15,5 +17,9 @@ A WYSIWYG editor field.
 	array( 
 		'id'   => 'example-field-wysiwyg', 
 		'name' => 'A WYSIWYG editor field', 
-		'type' => 'wysiwyg', 
+		'type' => 'wysiwyg',
+		'options' => array(
+			'textarea_height' => '200px'
+		)
+
 	),
