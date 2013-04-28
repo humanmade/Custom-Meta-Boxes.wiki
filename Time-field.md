@@ -18,7 +18,7 @@ Data is stored as a string in the format H:i A
 ## Example Usage
 
 	array( 
-		'id'   => 'example-field-data', 
-		'name' => 'A date field', 
-		'type' => 'date', 
+		'id'   => 'example-field-time', 
+		'name' => 'A time field', 
+		'type' => 'time', 
 	),
