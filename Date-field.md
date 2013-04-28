@@ -18,7 +18,7 @@ Data is stored as a string in the format MM/DD/YYYY. For dates stored as a unix 
 ## Example Usage
 
 	array( 
-		'id'   => 'example-field-data', 
+		'id'   => 'example-field-date', 
 		'name' => 'A date field', 
 		'type' => 'date', 
 	),
