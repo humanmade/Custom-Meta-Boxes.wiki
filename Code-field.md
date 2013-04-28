@@ -5,8 +5,8 @@ A textarea field for code
 ## Args
 
 * **id** (string) (required)
-* **type** 'textarea_code' (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
+* **type** 'textarea_code' (string) (required)
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **cols** (int) [1-12]
