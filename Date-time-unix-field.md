@@ -19,6 +19,6 @@ Data is stored as a unix timestamp.
 
 	array( 
 		'id'   => 'example-field-datetime', 
-		'name' => 'A date and time field', 
+		'name' => 'A unix date and time field', 
 		'type' => 'datetime_unix', 
 	),
