@@ -5,6 +5,15 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 *Note* Grouped field data cannot be used when doing a database query.
 
 
+## Args
+
+* **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field group title.
+* **type** 'group' (string) (required)
+* **desc** (string) Field description. Displayed below group title.
+* **repeatable** (bool)
+* **cols** (int) [1-12]
+
 ## Example Usage
 
 	array( 
