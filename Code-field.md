@@ -1,6 +1,6 @@
 A textarea field for code
 
-![Textarea Code Field](https://f.cloud.github.com/assets/494927/369484/5e3514f8-a2d8-11e2-939e-ef820c441aea.png)
+![Textarea Code Field](https://f.cloud.github.com/assets/494927/369483/5e3462c4-a2d8-11e2-9112-f8cc4402a510.png)
 
 ## Args
 
