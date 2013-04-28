@@ -5,8 +5,10 @@ Radio option fields. Allows an author to select one option using radio inputs.
 ## Args
 
 * **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field label.
 * **type** 'radio' (string) (required)
 * **options** (array)  (required) Array key is input value, Array value is input label
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** bool
 * **cols** int [1-12]
 
