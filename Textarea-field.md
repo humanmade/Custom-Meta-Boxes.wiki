@@ -5,8 +5,8 @@ A textarea field
 ## Args
 
 * **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field label.
 * **type** 'textarea' (string) (required)
-* **name** (string) Field display name. Used as field label.
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **cols** (int) [1-12]
