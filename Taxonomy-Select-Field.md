@@ -8,7 +8,9 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 * **id** string (required)
 * **type** 'taxonomy_select' (required)
-* **taxonomy** string (required)
+* **name** (string) (required) Field display name. Used as field label.
+* **taxonomy** (string) (required)
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** bool
 * **cols** int [1-12]
 
