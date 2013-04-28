@@ -6,7 +6,6 @@ A simple text input field
 
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **desc** (string) Field description. Displayed below label.
 * **type** 'text' (string) (required)
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
