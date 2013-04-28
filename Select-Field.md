@@ -7,11 +7,11 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 ## Args
 
 * **id** (string) (required)
-* **type** 'text' (required)
 * **name** (string) Field display name. Used as field label.
-* **desc** (string) Field description. Displayed below label.
+* **type** 'text' (required)
 * **options** (array) (required) - option_value => Option Name
 * **allow_none** (bool) Enable option for 'none'.
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **cols** (int) [1-12]
 
