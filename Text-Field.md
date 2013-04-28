@@ -6,6 +6,8 @@ A simple text input field
 
 * **id** (string) (required)
 * **type** 'text' (string) (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **default** (string) Set a default value 
 * **readonly** (bool) Values submitted by readonly fields are not saved.
