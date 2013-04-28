@@ -9,6 +9,7 @@ Data is stored as a string in the format MM/DD/YYYY
 ## Args
 
 * **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field label.
 * **type** 'text' (string) (required)
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
