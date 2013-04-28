@@ -8,6 +8,8 @@ Some arguments are required, some are optional
 
 * **id** string (required)
 * **type** 'text_url' (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** bool
 * **cols** int [1-12]
 
