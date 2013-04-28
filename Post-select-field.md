@@ -10,12 +10,14 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ## Args
 
-* **id** string (required)
+* **id** (string) (required)
 * **type** 'post_select' (required)
-* **query** array WP_Query args.
-* **use_ajax** bool
-* **repeatable** bool
-* **cols** int [1-12]
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
+* **query** (array) WP_Query args.
+* **use_ajax** (bool)
+* **repeatable** (bool)
+* **cols** (int) [1-12]
 
 ## Example Usage
 
