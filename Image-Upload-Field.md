@@ -12,11 +12,13 @@ Size argument: set field size. This is the size of the field when displayed in t
 
 ## Args
 
-* **id** string (required)
+* **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field label.
 * **type** 'image' (required)
-* **size** string
-* **repeatable** bool
-* **cols** int [1-12]
+* **size** (string)
+* **desc** (string) Field description. Displayed below label.
+* **repeatable** (bool)
+* **cols** (int) [1-12]
 
 ## Example Usage
 
