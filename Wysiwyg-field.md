@@ -19,7 +19,7 @@ A WYSIWYG editor field.
 		'name' => 'A WYSIWYG editor field', 
 		'type' => 'wysiwyg',
 		'options' => array(
-			'textarea_height' => '200px'
+			'textarea_rows' => '5'
 		)
 
 	),
