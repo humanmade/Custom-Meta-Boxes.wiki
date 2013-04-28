@@ -5,7 +5,9 @@ A simple text input field
 ## Args
 
 * **id** (string) (required)
-* **type** 'text_small' (required)
+* **type** (string) 'text_small' (required)
+* **name** (string) Field display name. Used as field label.
+* **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **readonly** (bool)
 * **cols** (int) [1-12]
