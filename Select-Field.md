@@ -11,6 +11,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 * **type** 'text' (required)
 * **options** (array) (required) - option_value => Option Name
 * **allow_none** (bool) Enable option for 'none'.
+* **multiple** (bool) Enable multi select.
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool)
 * **cols** (int) [1-12]
