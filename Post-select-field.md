@@ -18,6 +18,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 * **use_ajax** (bool)
 * **repeatable** (bool)
 * **cols** (int) [1-12]
+* **allow_none** (bool) Add an extra "None" option (only applies when not using the Ajax select)
 
 ## Example Usage
 
