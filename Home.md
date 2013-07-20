@@ -25,6 +25,9 @@
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 
+### Displaying In Your Theme
+[View Theme Instructions](https://gist.github.com/Cammoy/6044767)
+
 ### Advanced tutorials:
 
 * [Adding your own field types](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Adding-your-own-field-types)
