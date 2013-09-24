@@ -4,12 +4,19 @@ A WYSIWYG editor field.
 
 ## Args
 
+## Required args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'wysiwyg' (string) (required)
-* **options** (array) wp_editor settings. [See WordPress codex](http://codex.wordpress.org/Function_Reference/wp_editor).
+
+### Field Specific Args
+* **options** (array) (optional) wp_editor settings. [See WordPress codex](http://codex.wordpress.org/Function_Reference/wp_editor).
+
+### Optional Args
 * **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
+* **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
+* **readonly** (bool) Prevent authors editing this field value.
+* **default** (string) Set a default value 
 * **cols** (int) [1-12]
 
 ## Example Usage
