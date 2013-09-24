@@ -4,8 +4,12 @@ A simple text input field
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **type** (string) 'text_small' (required)
+* **name** (string) (required) Field display name. Used as field label.
+
+### Optional Args
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 * **readonly** (bool) Prevent authors editing this field
