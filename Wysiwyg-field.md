@@ -4,7 +4,7 @@ A WYSIWYG editor field.
 
 ## Args
 
-## Required args
+### Required args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'wysiwyg' (string) (required)
