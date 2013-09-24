@@ -6,15 +6,18 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'text' (required)
+
+### Field Specific Args
 * **options** (array) (required) - option_value => Option Name
-* **allow_none** (bool) Enable option for 'none'.
-* **multiple** (bool) Enable multi select.
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **cols** (int) [1-12]
+* **allow_none** (bool) (optional) Enable option for 'none'.
+* **multiple** (bool) (optional) Enable multi select.
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

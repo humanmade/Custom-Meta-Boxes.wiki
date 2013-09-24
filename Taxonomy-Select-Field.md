@@ -6,13 +6,16 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
-* **type** 'taxonomy_select' (required)
 * **name** (string) (required) Field display name. Used as field label.
+* **type** 'taxonomy_select' (required)
+
+### Field Specific Args
 * **taxonomy** (string) (required)
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **cols** (int) [1-12]
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

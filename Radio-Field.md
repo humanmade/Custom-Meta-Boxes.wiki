@@ -4,13 +4,16 @@ Radio option fields. Allows an author to select one option using radio inputs.
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'radio' (string) (required)
-* **options** (array)  (required) Array key is input value, Array value is input label
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** bool
-* **cols** int [1-12]
+
+### Field Specific Args
+* **options** (array) (required) Array key is input value, Array value is input label
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

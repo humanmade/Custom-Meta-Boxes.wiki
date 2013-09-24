@@ -10,15 +10,18 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **type** 'post_select' (required)
 * **name** (string) Field display name. Used as field label.
-* **desc** (string) Field description. Displayed below label.
+
+### Field Specific Args
 * **query** (array) WP_Query args.
 * **use_ajax** (bool)
-* **repeatable** (bool)
-* **cols** (int) [1-12]
 * **allow_none** (bool) Add an extra "None" option (only applies when not using the Ajax select)
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

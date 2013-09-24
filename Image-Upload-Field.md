@@ -12,13 +12,16 @@ Size argument: set field size. This is the size of the field when displayed in t
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'image' (required)
-* **size** (string)
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **cols** (int) [1-12]
+
+### Field Specific Args
+* **size** (string) (optional)
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

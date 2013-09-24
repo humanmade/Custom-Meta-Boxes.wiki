@@ -4,11 +4,13 @@ A single checkbox field.
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **desc** (string) Field description. Displayed below label.
 * **type** 'checkbox' (string) (required)
-* **cols** (int) [1-12]
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

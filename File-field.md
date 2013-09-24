@@ -6,12 +6,15 @@ The value saved is the attachment id.
 
 ## Args
 
+### Requried Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'file' (required)
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **cols** (int) [1-12]
+
+### Field Specific Args
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

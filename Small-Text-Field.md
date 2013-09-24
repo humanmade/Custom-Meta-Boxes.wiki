@@ -6,15 +6,12 @@ A simple text input field
 
 ### Required Args
 * **id** (string) (required)
-* **type** (string) 'text_small' (required)
 * **name** (string) (required) Field display name. Used as field label.
+* **type** (string) 'text_small' (required)
 
-### Optional Args
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
-* **readonly** (bool) Prevent authors editing this field
-* **default** (string) Set a default value
-* **cols** (int) [1-12]
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+
 
 ## Example  Usage
 

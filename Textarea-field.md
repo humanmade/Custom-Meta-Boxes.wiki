@@ -4,12 +4,13 @@ A textarea field
 
 ## Args
 
+### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'textarea' (string) (required)
-* **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **cols** (int) [1-12]
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 
 ## Example Usage
 

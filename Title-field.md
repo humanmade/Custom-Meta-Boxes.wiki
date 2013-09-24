@@ -4,11 +4,13 @@ A title field
 
 ## Args
 
+### Required Args
+
 * **id** (string) (required)
-* **type** 'title' (string) (required)
 * **name** (string) Field display name. Used as title text.
-* **desc** (string) Field description. Displayed below title.
-* **cols** (int) [1-12]
+* **type** 'title' (string) (required)
+
+No other args are accepted.
 
 ## Example Usage
 
