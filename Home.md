@@ -25,6 +25,10 @@
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 
+### Other Information
+
+* [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
+
 ### Displaying In Your Theme
 [View Theme Instructions](https://gist.github.com/Cammoy/6044767)
 
