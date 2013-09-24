@@ -9,6 +9,7 @@ Some arguments are required, some are optional
 ### Required Args
 * **id** string (required)
 * **type** 'text_url' (required)
+* **name** (string) (required) Field display name. Used as field label.
 
 ### Optional Args
 * **desc** (string) Field description. Displayed below label.
