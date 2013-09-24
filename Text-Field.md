@@ -8,7 +8,7 @@ A simple text input field
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'text' (string) (required)
 * **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
+* **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 * **default** (string) Set a default value 
 * **readonly** (bool) Values submitted by readonly fields are not saved.
 * **cols** (int) [1-12]
