@@ -30,9 +30,6 @@
 
 * [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 
-### Displaying In Your Theme
-[View Theme Instructions](https://gist.github.com/Cammoy/6044767)
-
 ### Advanced tutorials:
 
 * [Adding your own field types](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Adding-your-own-field-types)
