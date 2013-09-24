@@ -4,9 +4,8 @@ Pass an array of fields to the group. This is in the same format as when creatin
 
 Data for grouped fields are stored as serialized data on the group post meta entry.
 
-*Note* Grouped field data cannot be used when doing a database query.
-*Note* Nested groups is not supported.
-
+*Note* Grouped field data cannot really be used when doing a database query.
+*Note* Nested groups are not supported.
 
 ## Args
 
@@ -26,3 +25,16 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 		'type' => 'group',
 		'fields' => $fields // An array of fields. 
 	),
+
+## Using Grouped Field Data in a Theme
+
+As noted above, All of the data for individual fields within a group is stored as a serialized array in post meta, using the group ID as the meta key.
+
+To access this data, retrieve the meta data for the group, and use the grouped field ID to retrieve data from this. See the example below for more information:
+
+    $group_data = get_post_meta( get_the_id(), 'example-group', true );
+    
+    if ( ! empty( $group_data['group_field_1'] ) )
+        echo esc_html( $group_data['group_field_1'] );
+
+Note that as grouped field data is stored as a serialized array, it is not possible to use a single grouped field meta key to do a WordPress query.
