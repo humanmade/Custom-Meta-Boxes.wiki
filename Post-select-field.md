@@ -4,6 +4,8 @@ Use the 'query' argument to modify the posts that will be available as options. 
 
 If the 'use_ajax' argument is set to true, the options are populated by an AJAX request when the select field is first clicked.
 
+The value stored is the post ID.
+
 ![Post Select Field](https://f.cloud.github.com/assets/494927/369481/5e254a28-a2d8-11e2-9654-ae759900f6d0.png)
 
 Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement for select boxes.
@@ -34,3 +36,12 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 			'cat' => 8
 		)
 	);
+
+## Using the Data
+
+The Post Select Field stores a post ID. See the example code for more information:
+
+	$saved_post_id = get_post_meta( get_the_id(), 'example-field-post-select', true );
+
+	echo get_the_title( $saved_post_id );
+
