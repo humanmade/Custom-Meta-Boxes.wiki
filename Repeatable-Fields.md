@@ -1,6 +1,6 @@
-Any field can be made repeatable. This means that an editor clone the field to enter multiple meta values for the same field.
+Any field can be made repeatable. This means that an editor can clone the field to enter multiple values for the same field.
 
-To create a repeatable field, set `'repeatable' => true` when defining field args.
+To create a repeatable field, set `'repeatable' => true` when setting field args.
 
 Repeatable fields are stored as multiple meta entries using the same key. 
 
