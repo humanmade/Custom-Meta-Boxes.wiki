@@ -4,8 +4,9 @@ Pass an array of fields to the group. This is in the same format as when creatin
 
 Data for grouped fields are stored as serialized data on the group post meta entry.
 
-*Note* Grouped field data cannot really be used when doing a WordPress meta query.<br/>
-*Note* Nested groups are not supported.
+**Notes** 
+* Grouped field data cannot really be used when doing a WordPress meta query.<br/>
+* Nested groups are not supported.
 
 ## Args
 
