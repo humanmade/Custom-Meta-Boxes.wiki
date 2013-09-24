@@ -19,7 +19,7 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 * **fields** (array) (required) Group fields. An array of fields.
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 

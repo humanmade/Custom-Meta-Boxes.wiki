@@ -13,7 +13,7 @@ Radio option fields. Allows an author to select one option using radio inputs.
 * **options** (array) (required) Array key is input value, Array value is input label
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 

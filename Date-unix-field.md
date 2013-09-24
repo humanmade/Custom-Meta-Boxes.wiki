@@ -14,7 +14,7 @@ Data is stored as a string as a unix timestamp.
 * **type** 'date_unix' (string) (required)
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 

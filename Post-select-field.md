@@ -21,7 +21,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 * **allow_none** (bool) Add an extra "None" option (only applies when not using the Ajax select)
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 

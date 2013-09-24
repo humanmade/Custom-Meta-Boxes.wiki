@@ -17,7 +17,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 * **multiple** (bool) (optional) Enable multi select.
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 

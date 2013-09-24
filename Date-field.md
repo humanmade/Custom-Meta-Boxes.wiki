@@ -14,7 +14,7 @@ Data is stored as a string in the format MM/DD/YYYY. For dates stored as a unix 
 * **type** 'date' (string) (required)
 
 ### Optional Generic Args
-[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
 ## Example Usage
 
