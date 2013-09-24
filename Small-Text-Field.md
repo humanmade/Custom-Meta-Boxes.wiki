@@ -5,7 +5,6 @@ A simple text input field
 ## Args
 
 * **id** (string) (required)
-* **desc** (string) Field description. Displayed below label.
 * **type** (string) 'text_small' (required)
 * **desc** (string) Field description. Displayed below label.
 * **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
