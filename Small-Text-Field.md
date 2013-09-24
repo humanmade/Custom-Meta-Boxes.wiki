@@ -8,8 +8,8 @@ A simple text input field
 * **desc** (string) Field description. Displayed below label.
 * **type** (string) 'text_small' (required)
 * **desc** (string) Field description. Displayed below label.
-* **repeatable** (bool)
-* **readonly** (bool)
+* **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
+* **readonly** (bool) Prevent authors editing this field
 * **cols** (int) [1-12]
 
 ## Example  Usage
