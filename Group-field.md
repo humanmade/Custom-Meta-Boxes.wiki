@@ -15,7 +15,7 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 * **type** 'group' (string) (required)
 * **fields** (array) Group fields. An array of fields.
 * **desc** (string) Field description. Displayed below group title.
-* **repeatable** (bool)
+* **repeatable** (bool) see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 * **cols** (int) [1-12]
 
 ## Example Usage
