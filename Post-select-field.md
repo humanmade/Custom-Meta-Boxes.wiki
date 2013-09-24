@@ -37,7 +37,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 		)
 	);
 
-## Using the Data
+## Using the Data in a theme
 
 The Post Select Field stores a post ID. See the example code for more information:
 
