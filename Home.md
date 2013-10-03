@@ -1,6 +1,6 @@
 ### Getting started
 
-* [Setup/Install Custom Meta Boxes](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Setup)
+* [Setup/Install Custom Meta Boxes](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Setup-Install-Custom-Meta-Boxes)
 * [Creating a custom meta box](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Create-a-Meta-Box)
 * [Displaying Field Data](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Displaying-Field-Data)
 
