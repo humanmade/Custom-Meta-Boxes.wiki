@@ -17,5 +17,5 @@ A textarea field for code
 	array( 
 		'id'   => 'example-field-textarea-code', 
 		'name' => 'A code textarea field', 
-		'type' => 'textarea', 
+		'type' => 'textarea_code', 
 	)
