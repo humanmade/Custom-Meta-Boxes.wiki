@@ -16,7 +16,7 @@ class Email_Field extends CMB_Field {
 }
 ```
 
-There are several other methods you can implement, for example if you field needs extra JavaScript or CSS you can `wp_enqueue_script` / `wp_enqueue_script` by implementing `enqueue_scripts` and `enqueue_styles` respectively. See https://github.com/humanmade/Custom-Meta-Boxes/blob/master/classes.fields.php#L688 for an example of this. 
+There are several other methods you can implement, for example if you field needs extra JavaScript or CSS you can `wp_enqueue_script` / `wp_enqueue_script` by implementing `enqueue_scripts` and `enqueue_styles` respectively. See https://github.com/humanmade/Custom-Meta-Boxes/blob/master/classes.fields.php#L731 for an example of this. 
 
 If you want to adjust a value before it is stored as post meta in your field (for example, convert a local date into UTC) you can implement the `parse_save_value()` method like so:
 
