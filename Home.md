@@ -26,6 +26,9 @@
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 
+#### 3rd party field types
+* [Code Editor](https://github.com/mattheu/CMB-Code-Editor)
+
 ### Other Information
 
 * [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
