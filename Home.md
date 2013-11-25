@@ -26,7 +26,10 @@
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 
-#### 3rd party field types
+### 3rd party field types
+
+New field types for CMB that are not included are not included as part of the core project.
+
 * [Code Editor](https://github.com/mattheu/CMB-Code-Editor)
 
 ### Other Information
