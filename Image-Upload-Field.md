@@ -1,12 +1,10 @@
 Use this field to create allow image uploads. 
 
-This field supports drag-drop uploads - by dragging an image file into the field, it is uploaded automatically.
-
-Note: this field only allows uploading new images. It does not support selecting an existing image from the media library.
+This field invokes the native WordPress Media Upload. It thereby supports selecting directly from the Media Library, or adding to it via drag/drop. It defaults to the Media Library tab of the uploader.
 
 The value saved is the attachment id.
 
-![Image Upload Field](https://f.cloud.github.com/assets/494927/369477/5e1e89ea-a2d8-11e2-9906-32345fe4dbfa.png)
+![image-upload-field-example](https://f.cloud.github.com/assets/5148851/1626620/3e6390da-56e4-11e3-91e0-29b049efa756.png)
 
 ## Args
 
