@@ -18,7 +18,7 @@ The value saved is the attachment id.
 ### Field Specific Args
 * **size** (string) (optional) - Set display size and crop within the metabox
     * Example: 'height=100&width=100&crop=1'
-* **show_size** (bool) (optional) - Display size dimensions in a blank field.
+* **show_size** (bool) (optional) - Display size dimensions in an empty image field.
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
