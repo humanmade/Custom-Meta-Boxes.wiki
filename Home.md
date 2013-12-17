@@ -1,7 +1,7 @@
 ### Downloading
 
-* **Recommended** Clone the repository. You must then run `git submodule update --init`
-* Download zip. You will then need to get a copy of [select2](http://ivaynberg.github.io/select2/) and add it to the directory `js/select2`.
+* **Recommended Method** Clone the repository. You must then run `git submodule update --init`
+* **Alternative Method** Download zip. You will then need to get a copy of [select2](http://ivaynberg.github.io/select2/) and add it to the directory `js/select2`.
 
 ### Getting started
 
