@@ -7,8 +7,8 @@ It uses the field ID as the meta key.
     $value1 = get_post_meta( get_the_id(), 'example_field_1', true ); 
     $value2 = get_post_meta( get_the_id(), 'example_field_2', true ); 
 
-    echo $value_1;
-    echo $value_2;
+    echo $value1;
+    echo $value2;
 
 ## Displaying specific field types
 
