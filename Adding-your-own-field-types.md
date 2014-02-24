@@ -1,4 +1,6 @@
-To add your own field type you must extend the base class `CMB_Field` and implement some methods. Primarily you will need to add the `html()` method which is responsible for outputting a single copy of your field.
+### Step 1
+To add your own field type you must extend the base class `CMB_Field`. 
+You must provide the `html()` method which outputs your field.
 
 Taking an email field as an example:
 
@@ -16,7 +18,47 @@ class Email_Field extends CMB_Field {
 }
 ```
 
-There are several other methods you can implement, for example if you field needs extra JavaScript or CSS you can `wp_enqueue_script` / `wp_enqueue_script` by implementing `enqueue_scripts` and `enqueue_styles` respectively. See https://github.com/humanmade/Custom-Meta-Boxes/blob/master/classes.fields.php#L755 for an example of this. 
+### Step 2
+
+Filter `cmb_field_types` to add your new field. 
+The array key should be the field type, used when adding a field.
+The array value should be the field class name
+
+```
+add_filter( 'cmb_field_types', function( $cmb_field_types ) {
+ 	$cmb_field_types['email'] = 'Email_Field';
+	return $cmb_field_types;
+} );
+```
+
+### Step 3
+
+Use this field as normal. 
+
+```
+add_filter( 'cmb_meta_boxes', function cmb_sample_metaboxes( array $meta_boxes ) {
+
+    $meta_boxes[] = array(
+        'title'    => 'CMB Test - all fields',
+        'pages'    => 'page',
+        'show_on'  => array( 'id' => array( 1 ) ),
+        'context'  => 'normal',
+        'priority' => 'high',
+        'fields'   => array( 
+            'id'   => 'example-email-field', 
+            'name' => 'An example email field', 
+            'type' => 'email', 
+        )
+    );
+
+    return $meta_boxes; 
+
+}
+```
+
+#### Extra steps.
+
+There are several other methods you can implement, for example if you field needs extra JavaScript or CSS, enqueue these in using the `enqueue_scripts` and `enqueue_styles` methods respectively. See https://github.com/humanmade/Custom-Meta-Boxes/blob/master/classes.fields.php#L755 for an example of this. 
 
 If you want to adjust a value before it is stored as post meta in your field (for example, convert a local date into UTC) you can implement the `parse_save_value()` method like so:
 
@@ -38,3 +80,5 @@ class My_Date_Field extends CMB_Field {
 
 }
 ```
+
+If you make any cool useful fields that you want to share, let us know and we can add a link to the Wiki.
