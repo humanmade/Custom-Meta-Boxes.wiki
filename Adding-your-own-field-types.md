@@ -39,7 +39,7 @@ Use this field as normal.
 add_filter( 'cmb_meta_boxes', function cmb_sample_metaboxes( array $meta_boxes ) {
 
     $meta_boxes[] = array(
-        'title'    => 'CMB Test - all fields',
+        'title'    => 'CMB Test - Adding your own field types.',
         'pages'    => 'page',
         'show_on'  => array( 'id' => array( 1 ) ),
         'context'  => 'normal',
