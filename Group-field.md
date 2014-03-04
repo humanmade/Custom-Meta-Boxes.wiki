@@ -21,7 +21,7 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
-## Example Usage
+## Example Usage ( single group )
 
 	array( 
 		'id'   => 'example-group', 
@@ -36,9 +36,9 @@ As noted above, All of the data for individual fields within a group is stored a
 
 To access this data, retrieve the meta data for the group, and use the grouped field ID to retrieve data from this. See the example below for more information:
 
-	$group_data = get_post_meta( get_the_id(), 'example-group' );
-		if ( ! empty( $group_data ) )
-			foreach ( $group_data as $group ) {
-				echo esc_html( $group['group_field_1'] );
+	$group_data = get_post_meta( get_the_id(), 'example-group', true );
+
+		if ( ! empty( $group_data['group_field_1'] ) )
+    			echo esc_html( $group_data['group_field_1'] );
 
 Note that as grouped field data is stored as a serialized array, it is not possible to use a single grouped field meta key to do a WordPress query.
