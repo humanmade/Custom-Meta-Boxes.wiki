@@ -17,5 +17,6 @@ A textarea field
 	array( 
 		'id'   => 'example-field-textarea', 
 		'name' => 'A textarea field', 
-		'type' => 'textarea', 
+		'type' => 'textarea',
+                'rows' => 6,
 	)
