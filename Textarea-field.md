@@ -9,6 +9,9 @@ A textarea field
 * **name** (string) (required) Field display name. Used as field label.
 * **type** 'textarea' (string) (required)
 
+### Field Specific Args
+* **rows** (int) (optional) - The amount of rows the textarea should have - used to adjust the height.
+
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 
