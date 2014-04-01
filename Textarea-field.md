@@ -18,5 +18,5 @@ A textarea field
 		'id'   => 'example-field-textarea', 
 		'name' => 'A textarea field', 
 		'type' => 'textarea',
-                'rows' => 6,
-	)
+		'rows' => 6,
+	) 
