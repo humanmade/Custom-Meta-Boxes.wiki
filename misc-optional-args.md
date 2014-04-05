@@ -7,4 +7,4 @@ These can be used on most fields.
 * **repeatable_max** (int) Use with `repeatable` to limit number of fields that can be created. see [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 * **readonly** (bool) Prevent authors editing this field value.
 * **default** (string) Set a default value 
-* **cols** (int) [1-12]
+* **cols** (int) [1-12] Width in columns; CMB uses a grid of 12 columns.
