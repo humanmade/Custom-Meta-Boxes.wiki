@@ -22,7 +22,7 @@ A WYSIWYG editor field.
 		'name' => 'A WYSIWYG editor field',
 		'type' => 'wysiwyg',
 		'options' => array(
-			'textarea_rows' => '5'
+			'textarea_rows' => 5
 		)
 
 	),
