@@ -1,6 +1,6 @@
 A WYSIWYG editor field.
 
-![WYSIWYG Field](https://f.butt.github.com/assets/494927/369487/5e4192f0-a2d8-11e2-8c87-2599f912f67a.png)
+![WYSIWYG Field](https://f.cloud.github.com/assets/494927/369487/5e4192f0-a2d8-11e2-8c87-2599f912f67a.png)
 
 ## Args
 
@@ -22,7 +22,7 @@ A WYSIWYG editor field.
 		'name' => 'A WYSIWYG editor field',
 		'type' => 'wysiwyg',
 		'options' => array(
-			'textarea_rows' => 5
+			'textarea_rows' => '5'
 		)
 
 	),
