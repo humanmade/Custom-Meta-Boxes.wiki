@@ -44,3 +44,7 @@ New field types for CMB that are not included are not included as part of the co
 ### Advanced tutorials:
 
 * [Adding your own field types](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Adding-your-own-field-types)
+
+### Additional Resources
+
+* [Sublime Text Snippets](https://github.com/dleatherman/cmb-snippets)
