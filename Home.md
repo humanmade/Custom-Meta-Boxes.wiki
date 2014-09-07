@@ -30,6 +30,7 @@
 * [Date & Time (Unix) Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Date-Time-Unix-Field)
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
+* [Location - Google Maps](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Location-Field-Google-Maps)
 
 ### 3rd party field types
 
