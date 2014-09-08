@@ -1,7 +1,6 @@
 ### Downloading
 
-* **Recommended Method** Clone the repository. You must then run `git submodule update --init`
-* **Alternative Method** Download zip. You will then need to get a copy of [select2](http://ivaynberg.github.io/select2/) and add it to the directory `js/select2`.
+It is recommended that you use one of the stable tagged versions. See https://github.com/humanmade/Custom-Meta-Boxes/releases for the latest version. Either download or clone the repository and check out the latest tag.
 
 ### Getting started
 
