@@ -1,6 +1,6 @@
 Google Map location field
 
-**Note** When using this field you must comply with the terms of the google maps api licence.
+**Note** When using this field you must comply with the terms of the google maps API licence.
 
 ![](https://cloud.githubusercontent.com/assets/494927/4183006/f68d7d0a-3736-11e4-8ded-322abc65992f.png)
 
