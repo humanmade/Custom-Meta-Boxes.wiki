@@ -8,3 +8,4 @@ These can be used on most fields.
 * **readonly** (bool) Prevent authors editing this field value.
 * **default** (string) Set a default value 
 * **cols** (int) [1-12] Width in columns; CMB uses a grid of 12 columns.
+* **sortable** (bool) allow repeated fields to have their order changed.
