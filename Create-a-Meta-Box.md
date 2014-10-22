@@ -4,7 +4,7 @@ Each meta box can be created by passing an array of setting. See available argum
 
 ## Available Args
 
-* **id** (string) (required) HTML 'id' attribute of the meta box.
+* **id** (string) (optional) HTML 'id' attribute of the meta box. Constructed from title, if omitted.
 * **title** (string) (required) Title of the edit screen section, visible to user
 * **fields** (array) (required) An array of fields that will be added to the meta box.
 * **pages** (string/array) (required) The type of Write screen on which to show the meta box (eg 'post', 'page'). Also accepts an array of post types.
