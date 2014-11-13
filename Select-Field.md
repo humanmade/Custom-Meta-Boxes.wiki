@@ -9,7 +9,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 ### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **type** 'text' (required)
+* **type** 'select' (required)
 
 ### Field Specific Args
 * **options** (array) (required) - option_value => Option Name
