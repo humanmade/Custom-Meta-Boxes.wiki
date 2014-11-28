@@ -17,6 +17,8 @@ The value saved is the attachment id.
 * **size** (string) (optional) - Set display size and crop within the metabox
     * Example: 'height=100&width=100&crop=1'
 * **show_size** (bool) (optional) - Display size dimensions in an empty image field.
+* **library-type** (array) (optional) - By default the image field only includes 'image' other file types can be passed 
+    * Example: 'library-type' => array('image', 'video', 'audio', 'text', 'application' )
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
