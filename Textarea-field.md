@@ -1,6 +1,6 @@
 A textarea field
 
-![Textarea Field](https://f.cloud.github.com/assets/494927/369484/5e3514f8-a2d8-11e2-939e-ef820c441aea.png)
+![textarea](https://cloud.githubusercontent.com/assets/1039236/5246601/d205ed7c-7990-11e4-9d45-0c10acdfb7ef.png)
 
 ## Args
 
