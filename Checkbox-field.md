@@ -1,6 +1,6 @@
 A single checkbox field.
 
-![Checkbok Field](https://f.cloud.github.com/assets/494927/369474/5ded83fe-a2d8-11e2-9d99-e711fddaf64f.png)
+![checkbox](https://cloud.githubusercontent.com/assets/1039236/5246587/d163e54a-7990-11e4-8a8d-84af3e86d27c.png)
 
 ## Args
 
