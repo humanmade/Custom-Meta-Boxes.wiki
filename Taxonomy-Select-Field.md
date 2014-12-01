@@ -1,6 +1,6 @@
 Taxonomy select field. Displays a select input containing all terms within a given taxonomy.
 
-![Taxonomy Select Field](https://f.cloud.github.com/assets/494927/369480/5e26cb28-a2d8-11e2-8065-5e0bfb8b7d72.png)
+![taxanomy_select](https://cloud.githubusercontent.com/assets/1039236/5246598/d1de2d5a-7990-11e4-8b5f-0f9232b59d9c.png)
 
 Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement for select boxes.
 
