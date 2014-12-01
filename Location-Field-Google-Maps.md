@@ -2,7 +2,7 @@ Google Map location field
 
 **Note** When using this field you must comply with the terms of the google maps API licence.
 
-![](https://cloud.githubusercontent.com/assets/494927/4183006/f68d7d0a-3736-11e4-8ded-322abc65992f.png)
+![gmap](https://cloud.githubusercontent.com/assets/1039236/5246593/d1a8d54c-7990-11e4-9ee6-23050a3e2819.png)
 
 ## Args
 
