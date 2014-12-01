@@ -1,6 +1,6 @@
 A simple text input field
 
-![Small text field](https://f.cloud.github.com/assets/494927/368478/3d727ad8-a2c1-11e2-8ff0-b4f7918e316a.png)
+![text_small](https://cloud.githubusercontent.com/assets/1039236/5246600/d1fbcac2-7990-11e4-8e08-ac099974431b.png)
 
 ## Args
 
