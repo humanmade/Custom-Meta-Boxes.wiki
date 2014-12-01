@@ -4,7 +4,7 @@ JQuery UI datepicker is used when selecting dates.
 
 Data is stored as a string in the format MM/DD/YYYY. For dates stored as a unix timestamp, use the[ field date_unix](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Date-unix-field)
 
-![Date Field](https://f.cloud.github.com/assets/494927/369475/5e033014-a2d8-11e2-9e51-b4f1fa573ea0.png)
+![date](https://cloud.githubusercontent.com/assets/1039236/5246588/d16815ca-7990-11e4-8712-1b7e70f23111.png)
 
 ## Args
 
