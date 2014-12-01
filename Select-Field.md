@@ -1,6 +1,6 @@
 A select field. Options can be set manually by passing an array of option value => option name.
 
-![Select Field](https://f.cloud.github.com/assets/494927/369482/5e314332-a2d8-11e2-8f92-4ad2371877c7.png)
+![select](https://cloud.githubusercontent.com/assets/1039236/5246597/d1d706ec-7990-11e4-89ca-c609de7b39de.png)
 
 Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement for select boxes.
 
