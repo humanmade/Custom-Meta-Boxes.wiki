@@ -4,7 +4,7 @@ JavaScript timepicker is used for selecting the time.
 
 Data is stored as a string in the format H:i A
 
-![Time Field](https://f.cloud.github.com/assets/494927/369485/5e4184fe-a2d8-11e2-8283-9d2012616364.png)
+![time](https://cloud.githubusercontent.com/assets/1039236/5246603/d22efc8a-7990-11e4-8de9-13bebc8a63dc.png)
 
 ## Args
 
