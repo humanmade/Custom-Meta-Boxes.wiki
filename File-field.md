@@ -2,7 +2,7 @@ A file input field. Upload files, or select from the media library.
 
 The value saved is the attachment id.
 
-![File Field](https://f.cloud.github.com/assets/494927/369478/5e1e88dc-a2d8-11e2-8a86-46477aa61a3e.png)
+![file](https://cloud.githubusercontent.com/assets/1039236/5246592/d19dc9f4-7990-11e4-85ce-75d57d164927.png)
 
 ## Args
 
