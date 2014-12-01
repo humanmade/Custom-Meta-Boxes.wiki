@@ -1,6 +1,6 @@
 A WYSIWYG editor field.
 
-![WYSIWYG Field](https://f.cloud.github.com/assets/494927/369487/5e4192f0-a2d8-11e2-8c87-2599f912f67a.png)
+![wysiwyg](https://cloud.githubusercontent.com/assets/1039236/5246606/d24b4854-7990-11e4-9d6e-fad1836c71ab.png)
 
 ## Args
 
