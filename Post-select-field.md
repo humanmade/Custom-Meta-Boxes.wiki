@@ -6,7 +6,7 @@ If the 'use_ajax' argument is set to true, the options are populated by an AJAX 
 
 The value stored is the post ID.
 
-![Post Select Field](https://f.cloud.github.com/assets/494927/369481/5e254a28-a2d8-11e2-9654-ae759900f6d0.png)
+![post_select](https://cloud.githubusercontent.com/assets/1039236/5246595/d1c5ffd2-7990-11e4-9e94-577d5d9afb22.png)
 
 Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement for select boxes.
 
