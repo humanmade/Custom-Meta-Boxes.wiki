@@ -4,7 +4,8 @@ JQuery UI datepicker is used when selecting dates.
 
 Data is stored as a unix timestamp.
 
-![Date Time Field](https://f.cloud.github.com/assets/494927/369476/5e1a8e26-a2d8-11e2-9876-da6c92d186bf.png)
+![datetime_unix_date](https://cloud.githubusercontent.com/assets/1039236/5246590/d17c03c8-7990-11e4-98e5-88335f1fb827.png)
+![datetime_unix_time](https://cloud.githubusercontent.com/assets/1039236/5246591/d196692a-7990-11e4-98e5-666dd3fc781e.png)
 
 ## Args
 
