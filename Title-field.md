@@ -1,6 +1,6 @@
 A title field
 
-![Title Field](https://f.cloud.github.com/assets/494927/369486/5e4030e0-a2d8-11e2-86a9-ac0dda885a3e.png)
+![title](https://cloud.githubusercontent.com/assets/1039236/5246604/d2362cee-7990-11e4-97af-0b47dc036068.png)
 
 ## Args
 
