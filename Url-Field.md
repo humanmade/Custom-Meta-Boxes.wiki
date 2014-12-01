@@ -1,7 +1,6 @@
 A URL Field.
 
-![URL Field](https://f.cloud.github.com/assets/494927/368632/b43b92be-a2c4-11e2-9f59-582736910ef7.png)
-
+![url](https://cloud.githubusercontent.com/assets/1039236/5246605/d23859a6-7990-11e4-9df6-6064dd37e5c3.png)
 ## Args
 
 Some arguments are required, some are optional
