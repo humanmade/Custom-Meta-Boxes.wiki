@@ -4,7 +4,7 @@ This field invokes the native WordPress Media Upload. It thereby supports select
 
 The value saved is the attachment id.
 
-![image-upload-field-example](https://f.cloud.github.com/assets/5148851/1626620/3e6390da-56e4-11e3-91e0-29b049efa756.png)
+![image](https://cloud.githubusercontent.com/assets/1039236/5246594/d1ab4aac-7990-11e4-97cc-431ca2e8c7b7.png)
 
 ## Args
 
