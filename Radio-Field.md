@@ -1,6 +1,6 @@
 Radio option fields. Allows an author to select one option using radio inputs.
 
-![Radio Field](https://f.cloud.github.com/assets/494927/369479/5e24c972-a2d8-11e2-995c-92565bcafee9.png)
+![radio](https://cloud.githubusercontent.com/assets/1039236/5246596/d1ccc934-7990-11e4-9f07-f57b076f4fd0.png)
 
 ## Args
 
