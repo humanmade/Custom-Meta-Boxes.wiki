@@ -13,6 +13,8 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 
 ### Field Specific Args
 * **taxonomy** (string) (required)
+* **allow_none** (bool) Shows a blank option so the selection can be emptied
+* **multiple** (bool) When true allows selection of multiple taxonomy terms
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
