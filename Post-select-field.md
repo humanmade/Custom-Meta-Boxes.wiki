@@ -21,6 +21,7 @@ Uses [Select2](http://ivaynberg.github.io/select2/), a jQuery based replacement 
 * **query** (array) WP_Query args.
 * **use_ajax** (bool)
 * **allow_none** (bool) Add an extra "None" option (only applies when not using the Ajax select)
+* **multiple** (bool) When true allows selection of multiple posts
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
