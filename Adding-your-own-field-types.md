@@ -4,7 +4,7 @@ You must provide the `html()` method which outputs your field.
 
 Taking an email field as an example:
 
-```
+```php
 class Email_Field extends CMB_Field {
 
     public function html() {
@@ -24,7 +24,7 @@ Filter `cmb_field_types` to add your new field.
 The array key should be the field type, used when adding a field.
 The array value should be the field class name
 
-```
+```php
 add_filter( 'cmb_field_types', function( $cmb_field_types ) {
  	$cmb_field_types['email'] = 'Email_Field';
 	return $cmb_field_types;
@@ -35,7 +35,7 @@ add_filter( 'cmb_field_types', function( $cmb_field_types ) {
 
 Use this field as normal. 
 
-```
+```php
 add_filter( 'cmb_meta_boxes', function cmb_sample_metaboxes( array $meta_boxes ) {
 
     $meta_boxes[] = array(
@@ -62,7 +62,7 @@ There are several other methods you can implement, for example if you field need
 
 If you want to adjust a value before it is stored as post meta in your field (for example, convert a local date into UTC) you can implement the `parse_save_value()` method like so:
 
-```
+```php
 class My_Date_Field extends CMB_Field {
 
     public function html() {
