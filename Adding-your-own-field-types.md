@@ -44,11 +44,13 @@ add_filter( 'cmb_meta_boxes', function cmb_sample_metaboxes( array $meta_boxes )
         'show_on'  => array( 'id' => array( 1 ) ),
         'context'  => 'normal',
         'priority' => 'high',
-        'fields'   => array( 
-            'id'   => 'example-email-field', 
-            'name' => 'An example email field', 
-            'type' => 'email', 
-        )
+        'fields'   => array(
+            array(
+                'id'   => 'example-email-field',
+                'name' => 'An example email field',
+                'type' => 'email',
+            ),
+        ),
     );
 
     return $meta_boxes; 
