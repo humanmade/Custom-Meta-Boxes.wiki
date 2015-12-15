@@ -8,6 +8,21 @@ Repeatable fields are stored as separate meta entries using the same meta key.
 
 When using `repeatable` you can also set `repeatable_max` to restrict the number of repeatable fields that can be created.
 
+## Args
+
+### Required Args
+* **id** (string) (required)
+* **name** (string) (required) Field display name. Used as field group title.
+* **type** (string) (required)
+
+### Args Specific To Repeatable Fields
+* **repeatable** (bool) (required)
+* **repeatable_max** (int) (optional) Restrict number of fields to repeat.
+* **string-repeat-field** (string) (optional) Text for add button.
+* **string-delete-field** (string) (optional) Text for delete button.
+
+### Optional Generic Args
+[See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
 ## Example Usage
 
 	array(
