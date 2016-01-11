@@ -30,7 +30,8 @@ When using `repeatable` you can also set `repeatable_max` to restrict the number
 		'name'           => 'A simple text input',
 		'type'           => 'text',
 		'repeatable'     => true,
-		'repeatable_max' => 5
+		'repeatable_max' => 5,
+'string-repeat-field' => __( 'Add New', 'cmb' ),
 	),
 
 ## Using repeatable field data in your theme
