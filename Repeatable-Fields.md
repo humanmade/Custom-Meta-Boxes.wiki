@@ -26,13 +26,12 @@ When using `repeatable` you can also set `repeatable_max` to restrict the number
 ## Example Usage
 
 	array(
-		'id'             => 'example-field-text',
-		'name'           => 'A simple text input',
-		'type'           => 'text',
-		'repeatable'     => true,
-		'repeatable_max' => 5,
-'string-repeat-field' => __( 'Add New', 'cmb' ),
-	),
+		'id'                  => 'example-field-text',
+		'name'                => 'A simple text input',
+		'type'                => 'text',
+		'repeatable'          => true,
+		'repeatable_max'      => 5,
+		'string-repeat-field' => ‘Add New Button Label',
 
 ## Using repeatable field data in your theme
 
