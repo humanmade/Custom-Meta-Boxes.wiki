@@ -12,6 +12,7 @@ Each meta box can be created by passing an array of setting. See available argum
 * **hide_on** (array) (optional) Same as show_on, but allows you to hide by page template or post ID.
 * **context** (string) (optional) The part of the page where the edit screen section should be shown ('normal', 'advanced', or 'side'). Default: 'advanced'
 * **priority** (string) (optional) The priority within the context where the boxes should show ('high', 'core', 'default' or 'low')
+* **desc** (string) (optional) Meta box description. Displayed as first item in meta box, above fields.
 
 ## Example Code
 
@@ -27,6 +28,7 @@ Each meta box can be created by passing an array of setting. See available argum
 			'context'    => 'normal',
 			'priority'   => 'high',
 			'fields' => $fields // an array of fields - see individual field documentation.
+                        'desc'  => 'This is the meta box description.',
 		);
 
 		return $meta_boxes; 
