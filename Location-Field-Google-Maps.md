@@ -9,7 +9,8 @@ Google Map location field
 ### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **type** 'text' (string) (required)
+* **type** 'gmap' (string) (required)
+* **google_api_key** (string) (required) Google API key matched to your site. Map will not load without this.
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
