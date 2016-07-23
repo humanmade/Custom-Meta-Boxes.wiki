@@ -8,6 +8,7 @@
 
 * [Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Text-Field)
 * [Small Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Small-Text-Field)
+* [Numbaer Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Number-Field)
 * [URL Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/URL-Field)
 * [WYSIWYG Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/WYSIWYG-Field)
 * [Textarea Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Textarea-Field)
