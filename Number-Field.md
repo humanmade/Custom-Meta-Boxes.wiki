@@ -1,11 +1,14 @@
-A simple text input field
+A simple number field
 
 ## Args
 
 ### Required Args
 * **id** (string) (required)
 * **name** (string) (required) Field display name. Used as field label.
-* **type** 'text' (string) (required)
+* **type** 'number' (string) (required)
+
+### Optional Args
+* **step** (int) Step-up interval amount
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
