@@ -4,6 +4,7 @@
 * [Creating a custom meta box](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Create-a-Meta-Box)
 * [Displaying Field Data](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Displaying-Field-Data)
 * [Optional Generic Field Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
+* [Repeatable Fields](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Repeatable-Fields)
 
 ### Available Field Types
 
