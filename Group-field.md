@@ -17,6 +17,8 @@ Data for grouped fields are stored as serialized data on the group post meta ent
 
 ### Field Specific Args
 * **fields** (array) (required) Group fields. An array of fields.
+* **string-repeat-field** (string) Label for new group button,
+* **string-delete-field** (string) Label for delete group button,
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
