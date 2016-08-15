@@ -27,7 +27,7 @@ Each meta box can be created by passing an array of setting. See available argum
 			'hide_on' => array( 'page-template' => array( 'test-page-template.php' ) ),
 			'context'    => 'normal',
 			'priority'   => 'high',
-			'fields' => $fields // an array of fields - see individual field 
+			'fields' => $fields, // an array of fields - see individual field 
 			'desc'  => 'This is the meta box description.',
 		);
 
