@@ -18,7 +18,7 @@ Radio option fields. Allows an author to select one option using radio inputs.
 ## Example Usage
 
 	array( 
-		'id'      => 'example-field-text', 
+		'id'      => 'example-field-radio', 
 		'type'    => 'radio', 
 		'options' => array( 
 			'option-1' => 'Option 1', 
