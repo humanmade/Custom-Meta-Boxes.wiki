@@ -29,3 +29,4 @@
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 * [Location - Google Maps](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Location-Field-Google-Maps)
+* [Colour Picker](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Colour-Picker-Field)
