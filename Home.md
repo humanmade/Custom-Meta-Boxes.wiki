@@ -6,12 +6,14 @@ It is recommended that you use one of the stable tagged versions. See https://gi
 
 * [Setup/Install Custom Meta Boxes](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Setup-Install-Custom-Meta-Boxes)
 * [Creating a custom meta box](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Create-a-Meta-Box)
+* [Misc optional args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/misc-optional-args)
 * [Displaying Field Data](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Displaying-Field-Data)
 
 ### Available Field Types
 
 * [Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Text-Field)
 * [Small Text Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Small-Text-Field)
+* [Number Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Number-Field)
 * [URL Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/URL-Field)
 * [WYSIWYG Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/WYSIWYG-Field)
 * [Textarea Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Textarea-Field)
@@ -30,6 +32,7 @@ It is recommended that you use one of the stable tagged versions. See https://gi
 * [Group](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Group-Field)
 * [Title](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Title-Field)
 * [Location - Google Maps](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Location-Field-Google-Maps)
+* [Colour Picker](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Colour-Picker-Field)
 
 ### 3rd party field types
 
