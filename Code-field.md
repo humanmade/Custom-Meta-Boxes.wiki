@@ -10,7 +10,7 @@ A textarea field for code
 * **type** 'textarea_code' (string) (required)
 
 ### Field Specific Args
-* **rows** (int) (optional) - The amount of rows the textarea should have - used to adjust the height.
+* **rows** (int) (optional) - The amount of rows the code field should have - used to adjust the height.
 
 ### Optional Generic Args
 [See Optional Generic Args](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Misc-Optional-Args)
