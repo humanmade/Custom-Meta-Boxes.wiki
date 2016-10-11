@@ -21,5 +21,5 @@ A textarea field for code
 		'id'   => 'example-field-textarea-code', 
 		'name' => 'A code textarea field', 
 		'type' => 'textarea_code',
-                'rows' => 6,
+        'rows' => 6,
 	)
