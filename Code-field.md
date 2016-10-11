@@ -20,6 +20,6 @@ A textarea field for code
 	array( 
 		'id'   => 'example-field-textarea-code', 
 		'name' => 'A code textarea field', 
-		'type' => 'textarea_code', 
+		'type' => 'textarea_code',
                 'rows' => 6,
 	)
