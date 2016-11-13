@@ -1,5 +1,6 @@
 A colour picker field
 
+![Color Picker](https://cloud.githubusercontent.com/assets/1039236/20247194/e9ad6b3e-a9eb-11e6-9ff5-70c18bf05d97.JPG)
 ## Args
 
 ### Required Args
