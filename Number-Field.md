@@ -1,5 +1,6 @@
 A simple number field
 
+![Number](https://cloud.githubusercontent.com/assets/1039236/20247196/f01bfdaa-a9eb-11e6-9e45-cd18d2093186.JPG)
 ## Args
 
 ### Required Args
