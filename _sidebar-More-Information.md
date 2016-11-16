@@ -26,7 +26,7 @@
 * [Date (Unix) Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Date-Unix-Field)
 * [Date & Time (Unix) Field](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Date-Time-Unix-Field)
 
-**Wordpress**
+**WordPress**
 * [Taxonomy Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Taxonomy-Select-Field)
 * [Post Select](https://github.com/humanmade/Custom-Meta-Boxes/wiki/Post-Select-Field)
 
