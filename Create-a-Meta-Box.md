@@ -21,14 +21,14 @@ Each meta box can be created by passing an array of setting. See available argum
 	function cmb_sample_metaboxes( array $meta_boxes ) {
 		
 		$meta_boxes[] = array(
-			'title' => 'CMB Test - all fields',
-			'pages' => 'page',
-			'show_on' => array( 'id' => array( 1 ) ),
-			'hide_on' => array( 'page-template' => array( 'test-page-template.php' ) ),
-			'context'    => 'normal',
-			'priority'   => 'high',
-			'fields' => $fields, // an array of fields - see individual field 
-			'desc'  => 'This is the meta box description.',
+			'title'    => 'CMB Test - all fields',
+			'pages'    => 'page',
+			'show_on'  => array( 'id' => array( 1 ) ),
+			'hide_on'  => array( 'page-template' => array( 'test-page-template.php' ) ),
+			'context'  => 'normal',
+			'priority' => 'high',
+			'fields'   => $fields, // an array of fields - see individual field 
+			'desc'     => 'This is the meta box description.',
 		);
 
 		return $meta_boxes; 
