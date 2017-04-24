@@ -60,4 +60,4 @@ New field types for CMB that are not included are not included as part of the co
 ### Additional Resources
 
 * [SublimeText Snippets](https://github.com/lubusIN/CMB-sublime-snippets)
-* [Atom Snippets] (https://github.com/lubusIN/CMB-Atom-Snippets)
+* [Atom Snippets](https://github.com/lubusIN/CMB-Atom-Snippets)
