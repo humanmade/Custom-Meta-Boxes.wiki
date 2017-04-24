@@ -45,7 +45,7 @@ It is recommended that you use one of the stable tagged versions. See https://gi
 
 ### 3rd party field types
 
-New field types for CMB that are not included are not included as part of the core project.
+New field types for CMB that are not included as part of the core project.
 
 * [Code Editor](https://github.com/mattheu/CMB-Code-Editor)
 
