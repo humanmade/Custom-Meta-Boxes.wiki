@@ -30,3 +30,9 @@ The value saved is the attachment id.
 		'name' => 'An image input', 
 		'type' => 'image', 
 	),
+
+## Displaying Uploaded Image
+
+    $image_id = get_post_meta( $my_post_id, 'my-image-meta-id', true );  // Get image ID.
+    $url = wp_get_attachment_url( $image_id ); // Get the URL only.
+    wp_get_attachment_image( $image_id );  // Get a full image tag.
